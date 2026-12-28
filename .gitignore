@@ -1,0 +1,34 @@
+# Dependencias de Node
+node_modules/
+
+# Compilados de Java
+target/
+*.class
+
+# Compilados de Pascal
+*.o
+*.ppu
+*.exe
+# En Linux y macOS el ejecutable no tiene extensión: solo se versiona el .pas
+Primer_Año/Segundo_Semestre/Taller_de_Programacion/Pascal/**/Puntos/*
+!Primer_Año/Segundo_Semestre/Taller_de_Programacion/Pascal/**/Puntos/*.pas
+
+# Editores e IDE
+.settings/
+.idea/
+*.iml
+tempCodeRunnerFile.*
+
+# Sistema operativo
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Archivos temporales y credenciales
+*.log
+*.tmp
+~$*
+.env
+.env.*
+!.env.example
