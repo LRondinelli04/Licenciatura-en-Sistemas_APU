@@ -3,7 +3,7 @@
 	"tasks": [
 		{
 			"type": "Live Preview",
-			"workspacePath": "/Users/lucasrondinelli/Desktop/FACULTAD/Primer Año/Segundo Semestre/Taller de Programacion",
+			"workspacePath": "${workspaceFolder}",
 			"problemMatcher": [],
 			"label": "Live Preview: Ejecutar servidor",
 			"group": {

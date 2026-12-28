@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Licenciatura en Sistemas y APU, Facultad de Informática, UNLP">
+  <rect width="1200" height="300" rx="16" fill="#12263f"/>
+  <g fill="none" stroke="#5fb3c9" stroke-width="3">
+    <path d="M1010 62 L930 132 M1010 62 L1090 132 M930 132 L890 212 M930 132 L970 212 M1090 132 L1050 212 M1090 132 L1130 212" opacity=".65"/>
+    <g fill="#12263f">
+      <circle cx="1010" cy="62" r="20"/><circle cx="930" cy="132" r="18"/><circle cx="1090" cy="132" r="18"/>
+      <circle cx="890" cy="212" r="15"/><circle cx="970" cy="212" r="15"/><circle cx="1130" cy="212" r="15"/>
+    </g>
+    <circle cx="1050" cy="212" r="15" fill="#f2b84b" stroke="#f2b84b"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="128" font-size="54" font-weight="700" fill="#ffffff">Licenciatura en Sistemas</text>
+    <text x="64" y="180" font-size="30" fill="#f2b84b">y Analista Programador Universitario</text>
+    <text x="64" y="236" font-size="23" fill="#c5d5e4">Teorías, prácticas, parciales y machetes · Informática, UNLP</text>
+  </g>
+</svg>
