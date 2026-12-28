@@ -84,8 +84,6 @@ git sparse-checkout set Tercer_Año/Segundo_Semestre/BD1
 
 ## Fuentes y créditos
 
-- **Teorías, enunciados y explicaciones:** pertenecen a las cátedras de la Facultad de Informática de la UNLP y a sus autores. Se comparten con fines de estudio.
-- **Parciales de otros años:** compartidos entre estudiantes. Cada README detalla de dónde salen.
-- **Resoluciones, código y machetes:** elaboración propia, salvo donde se indique lo contrario.
-
-¿Encontraste un error, falta un crédito o querés que se quite algo tuyo? [Abrí un issue](https://github.com/LRondinelli04/Licenciatura-en-Sistemas_APU/issues).
+- **Teorías, enunciados y explicaciones:** pertenecen a las cátedras de la Facultad de Informática de la UNLP y a sus autores.
+- **Parciales de otros años:** compartidos entre estudiantes (drives, repositorios, whatsapp, etc).
+- **Resoluciones, código y machetes:** elaboración propia, a menos que indique lo contrario.
