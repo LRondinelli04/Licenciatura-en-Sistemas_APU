@@ -28,6 +28,7 @@ Acá reúno el material de mi cursada de la **Licenciatura en Sistemas** y de **
 |:--:|---|:--:|:--:|:--:|:--:|:--:|
 | 1° | **[Conceptos de Algoritmos, Datos y Programas](Primer_A%C3%B1o/Primer_Semestre/CADP/README.md)** | 🟡 | — | — | — | — |
 | 1° | **[Organización de Computadoras](Primer_A%C3%B1o/Primer_Semestre/Organizacion_de_Computadoras/README.md)** | ✅ | ✅ | 🟡 | 🟡 | ✅ |
+| 2° | **[Arquitectura de Computadoras](Primer_A%C3%B1o/Segundo_Semestre/Arquitectura_de_Computadoras/README.md)** | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 2° | **[Taller de Programación](Primer_A%C3%B1o/Segundo_Semestre/Taller_de_Programacion/README.md)** | 🟡 | 🟡 | 🟡 | 🟡 | — |
 
 ### Segundo año

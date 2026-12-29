@@ -4,7 +4,7 @@
 
 Material de la materia **Organización de Computadoras (OC)**, del primer semestre de primer año de la carrera, en la Facultad de Informática de la UNLP. Las prácticas son de la cursada 2023.
 
-Página oficial de la catedra: [text](https://weblidi.info.unlp.edu.ar/catedras/organizacion/index.php)
+Página oficial de la catedra: [Organización de Computadoras](https://weblidi.info.unlp.edu.ar/catedras/organizacion/index.php)
 ---
 
 ## Contenido de la carpeta
