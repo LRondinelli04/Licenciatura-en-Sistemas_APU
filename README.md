@@ -36,7 +36,7 @@ Acá reúno el material de mi cursada de la **Licenciatura en Sistemas** y de **
 | Semestre | Materia | Teorías | Prácticas | Parciales | Resoluciones | Machete |
 |:--:|---|:--:|:--:|:--:|:--:|:--:|
 | 1° | **[Algoritmos y Estructuras de Datos](Segundo_A%C3%B1o/Primer_Semestre/AyED/README.md)** | — | 🟡 | ✅ | 🟡 | — |
-| 1° | **[Fundamentos de Organización de Datos](Segundo_A%C3%B1o/Primer_Semestre/FOD/README.md)** | 🟡 | 🟡 | ✅ | 🟡 | — |
+| 1° | **[Fundamentos de Organización de Datos](Segundo_A%C3%B1o/Primer_Semestre/FOD/README.md)** | ✅ | ✅ | ✅ | 🟡 | ✅ |
 | 1° | **[Seminario de Lenguajes (JavaScript)](Segundo_A%C3%B1o/Primer_Semestre/Seminario_de_Lenguajes_JS/README.md)** | ✅ | — | — | ✅ | — |
 | 2° | **[Diseño de Bases de Datos](Segundo_A%C3%B1o/Segundo_Semestre/DBD/README.md)** | — | 🟡 | — | 🟡 | — |
 | 2° | **[Introducción a los Sistemas Operativos](Segundo_A%C3%B1o/Segundo_Semestre/ISO/README.md)** | ✅ | ✅ | ✅ | 🟡 | ✅ |
