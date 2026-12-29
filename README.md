@@ -47,7 +47,7 @@ Acá reúno el material de mi cursada de la **Licenciatura en Sistemas** y de **
 
 | Semestre | Materia | Teorías | Prácticas | Parciales | Resoluciones | Machete |
 |:--:|---|:--:|:--:|:--:|:--:|:--:|
-| 1° | **[Matemática 3](Tercer_A%C3%B1o/Primer_Semestre/Matematica_III/README.md)** | ✅ | ✅ | 🟡 | — | 🟡 |
+| 1° | **[Matemática 3](Tercer_A%C3%B1o/Primer_Semestre/Matematica_III/README.md)** | ✅ | ✅ | ✅ | 🟡 | ✅ |
 | 2° | **[Bases de Datos 1](Tercer_A%C3%B1o/Segundo_Semestre/BD1/README.md)** | ✅ | ✅ | ✅ | 🟡 | ✅ |
 
 Los nombres y la ubicación de las materias siguen el [Plan 2021](https://www.info.unlp.edu.ar/licenciatura-en-sistemas-plan-2021/). Si cursás con el [Plan 2027](https://www.info.unlp.edu.ar/licenciatura-en-sistemas-plan-2027/), algunas cambian de nombre o de contenido.
